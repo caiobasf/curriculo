@@ -1,0 +1,220 @@
+%-------------------------
+% Curriculo em LaTex
+% Author : Caio Ferreira
+% Baseado no: https://github.com/sb2nov/resume e Jake Ryan
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[brazilian]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+\usepackage{charter}
+% Alternativas: \usepackage{XCharter}  ou  \usepackage{libertine}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%  Curriculo Começa Aqui  %
+
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge \scshape Caio Ferreira} \\ \vspace{1pt}
+    \small \href{https://wa.me/5511916210105}{\underline{(11) 91621-0105}} $|$ \href{mailto:caiobasff@gmail.com}{\underline{caiobasff@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/caiobasf}{\underline{linkedin.com/in/caiobasf}} $|$
+    \href{https://github.com/caiobasf}{\underline{github.com/caiobasf}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Resumo Profissional}
+  \small{Desenvolvedor Fullstack com 3 anos de experiência, criando automações e plataformas escaláveis para empresas e pessoas. Minha stack principal é TypeScript, Python, Next.js e PostgreSQL, com foco em arquitetura de sistemas. Automatizei o envio mensal da folha de pagamento para 350+ colaboradores, reduzindo em cerca de 97\% o tempo de trabalho, de 6 horas para 10 minutos. Também desenvolvi uma gestão de licenças que identificou mais de 100 licenças ociosas e gerou economia de cerca de R\$ 5.000 por mês. Atualmente estou aberto a oportunidades de desenvolvimento e automação, presenciais, remotas ou híbridas, em São Paulo.}
+
+%-----------EDUCATION-----------
+\section{Educação}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {ETEC Abdias do Nascimento}{São Paulo, SP}
+      {Ensino Médio Tecnico em Desenvolvimento de Sistemas}{Jan 2023 -- Dez 2025}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experiencia}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Jovem Aprendiz de TI}{Mai 2026 -- Presente}
+      {THE LED}{São Paulo, SP}
+      \resumeItemListStart
+        \resumeItem{Arquitetei e desenvolvi uma plataforma web escalável (Next.js, TypeScript, PostgreSQL) com controle de acesso para RH, Contas, TI e Técnicos de Campo, automatizando a gestão de colaboradores, pagamentos, ativos, licenças e processos de desenvolvimento}
+        \resumeItem{Desenvolvi a gestão de licenças (Adobe, AutoCAD, Vivo) e de ativos, integrada a Microsoft Graph, Deskmanager, RD Station e DocuSign, com atualização em tempo real e termo de responsabilidade por equipamento. Identifiquei mais de 100 licenças ociosas, economizando cerca de R\$ 5.000 por mês}
+        \resumeItem{Automatizei a admissão e o desligamento de colaboradores com webhooks da Sólides e Microsoft Graph, criando ou bloqueando e-mails e atribuindo ou removendo licenças}
+        \resumeItem{Automatizei o processamento e envio mensal da folha de pagamento para 350+ colaboradores via Microsoft Graph, reduzindo o tempo de trabalho de 6 horas para 10 minutos}
+        \resumeItem{Desenvolvi uma PWA de registro de ponto com validação por geolocalização do local onde o colaborador está alocado}
+        \resumeItem{Criei um painel de auditoria com IA (API DeepSeek) para detectar oscilações e requisições anômalas}
+        \resumeItem{Reforcei a segurança da plataforma: detectei mais de 100 requisições de bots maliciosos e 4 tentativas de invasão por força bruta, com bloqueio por IP, sem nenhuma invasão bem-sucedida}
+        \resumeItem{Implementei um pipeline de CI/CD com validação antes do deploy, evitando 50+ quedas da aplicação por falhas de build, e criei workflows com agentes e MCPs no Claude Code para agilizar o desenvolvimento}
+        \resumeItem{Auxiliei na formatação, configuração, limpeza e manutenção de notebooks e desktops corporativos (Windows, Linux e macOS)}
+        \resumeItem{Realizei atendimento Help Desk N1 e N2, presencial e remoto, investigando e solucionando problemas de hardware, software, rede e acessos dos colaboradores}
+        \resumeItem{Prestei suporte ao Microsoft 365, resolvendo falhas de e-mail, Teams e OneDrive, redefinindo senhas e ajustando permissões de usuários}
+        \resumeItem{Diagnostiquei problemas de infraestrutura envolvendo conexão, VPN, Wi-Fi e impressoras, escalando os casos mais complexos}
+        \resumeItem{Solucionei erros em sistemas corporativos, instalei programas e configurei licenças}
+        \resumeItem{Registrei e acompanhei chamados no Deskmanager até a solução}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Jovem Aprendiz de Operações}{Nov 2025 -- Mai 2026}
+      {Concentrix}{São Paulo, SP}
+      \resumeItemListStart
+        \resumeItem{Integrei uma planilha Excel na nuvem à ferramenta de análise de atendimento iX Hello, reduzindo o tempo de análise de 30 para 5 minutos por ligação}
+        \resumeItem{Estruturei e automatizei planilhas em Excel com fórmulas avançadas (PROCV), validação de dados e recursos visuais, facilitando a análise de informações e a tomada de decisões}
+        \resumeItem{Desenvolvi apresentações executivas em PowerPoint com foco em clareza e hierarquia visual, seguindo as diretrizes de comunicação da empresa}
+        \resumeItem{Criei um projeto de comunicação em uma plataforma interna, divulgando novidades da empresa e do mercado, além de relatos de colaboradores, para todo o setor de Operações}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projetos}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{MarshallsClub} $|$ \emph{Next.js, TypeScript, Tailwind CSS, PostgreSQL, PWA, Figma}}{Jul 2026 -- Presente}
+          \resumeItemListStart
+            \resumeItem{Concebi e prototipei uma PWA mobile-first para Marshalls (comissários de pista) do Brasil e do exterior, com fluxos para celular e desktop acessíveis pelo navegador, sem depender de loja de aplicativos}
+            \resumeItem{Projetei as telas no Figma e implementei o front-end em Next.js, TypeScript e Tailwind CSS, com fluxos de login, cadastro e gerenciamento de equipamentos em layout responsivo}
+            \resumeItem{Arquitetei a solução com front-end e back-end em repositórios separados, dentro de uma organização no GitHub, e uma API conectada ao PostgreSQL, com migrações (migrations) de banco e testes de build}
+            \resumeItem{Defini o escopo do protótipo a partir de dois objetivos: organizar os fluxos internos de voluntários e aproximar fãs de automobilismo dos bastidores das corridas}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{THE LED AI} $|$ \emph{Next.js, TypeScript, PostgreSQL, Microsoft Graph, API DeepSeek}}{Mai 2026 -- Presente}
+          \resumeItemListStart
+            \resumeItem{Arquitetei e desenvolvi uma plataforma web escalável (Next.js, TypeScript, PostgreSQL) com controle de acesso para RH, Contas, TI e Técnicos de Campo, automatizando a gestão de colaboradores, pagamentos, ativos, licenças e processos de desenvolvimento}
+            \resumeItem{Desenvolvi a gestão de licenças (Adobe, AutoCAD, Vivo) e de ativos, integrada a Microsoft Graph, Deskmanager, RD Station e DocuSign. Identifiquei mais de 100 licenças ociosas, economizando cerca de R\$ 5.000 por mês}
+            \resumeItem{Automatizei o processamento e envio mensal da folha de pagamento para 350+ colaboradores via Microsoft Graph, reduzindo o tempo de trabalho de 6 horas para 10 minutos}
+            \resumeItem{Criei um painel de auditoria com IA (API DeepSeek) para detectar oscilações e requisições anômalas}
+            \resumeItem{Reforcei a segurança da plataforma: detectei mais de 100 requisições de bots maliciosos e 4 tentativas de invasão por força bruta, com bloqueio por IP, sem nenhuma invasão bem-sucedida}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Libralizei} $|$ \emph{TypeScript, Next.js, React, Node.js, PostgreSQL, MediaPipe, Visão computacional}}{Jan 2025 -- Dez 2025}
+          \resumeItemListStart
+            \resumeItem{Desenvolvi, em equipe de 4 pessoas, a plataforma web full stack, incluindo autenticação e login, e defini a arquitetura e a modelagem do banco PostgreSQL, com consultas SQL sem ORM}
+            \resumeItem{Treinei a rede neural de reconhecimento de sinais e integrei o MediaPipe a um pipeline em tempo real pela câmera, alcançando 75\% de precisão no reconhecimento de palavras escolhidas e letras do alfabeto}
+            \resumeItem{Realizei testes presenciais com mais de 100 usuários e coletei 10 feedbacks online}
+            \resumeItem{Recebi o feedback de um usuário que, pela primeira vez, conseguiu soletrar o próprio nome para a mãe, que tem deficiência auditiva}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Oracle Discovery Data} $|$ \emph{Python, Oracle Analytics Cloud (OAC), Visualização de Dados, Business Intelligence (BI)}}{Set 2024}
+          \resumeItemListStart
+            \resumeItem{Dei suporte à análise de mais de 1.000 dados reais coletados pela Oracle, integrando Python ao Oracle Analytics Cloud (OAC) para estruturar a análise de indicadores de uma pesquisa sobre o ODS 3 (Saúde e Bem-Estar)}
+            \resumeItem{Dei suporte à apresentação dos dados por meio de dashboards interativos no OAC, traduzindo a análise em indicadores de Business Intelligence (BI) para a equipe e a liderança}
+            \resumeItem{Apresentei, para líderes da Oracle e para o presidente da Oracle no Brasil, o protótipo de uma solução de realidade aumentada para exercícios físicos, recebendo elogios e a perspectiva de um possível novo negócio para o grupo}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Stack e Habilidades}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Linguagens}{: Python, TypeScript, C/C++, SQL (Postgres, MySQL), JavaScript, HTML/CSS} \\
+     \textbf{Frameworks}{: React, Node.js, Express, Next.Js, Mediapipe} \\
+     \textbf{Testes}{: Playwright, React Testing Library} \\
+     \textbf{Ferramentas}{: Git, Github, Github Actions, Docker, VS Code, Visual Studio, PyCharm} \\
+     \textbf{IAs}{: Claude Code, DeepSeek, Codex, Kimi, OpenCode} \\
+     \textbf{Idiomas}{: Inglês (Avançado) / Português (Nativo)}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
